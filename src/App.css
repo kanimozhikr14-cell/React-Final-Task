@@ -1,10 +1,10 @@
-/* Page styling */
+
 body {
   margin: 0;
   font-family: Arial, Helvetica, sans-serif;
   background-color: #f5f5f5;
 }
-/* Mobile Responsive */
+
 @media (max-width: 768px){
 
 .header{
@@ -21,7 +21,7 @@ body {
   width:120px;
 }
 }
-/* Header navigation */
+
 .header {
   display: flex;
   justify-content: center;
@@ -30,7 +30,7 @@ body {
   padding: 15px;
 }
 
-/* Links inside header */
+
 .header a {
   color: white;
   text-decoration: none;
@@ -39,19 +39,19 @@ body {
   transition: 0.5s;
 }
 
-/* Hover effect */
+
 .header a:hover {
   background-color: #ff9800;
   border-radius: 5px;
 }
 
-/* Page content */
+
 .container {
   text-align: center;
   padding: 40px;
 }
 
-/* Services nested links */
+
 .services-links {
   margin-top: 20px;
 }
@@ -69,14 +69,14 @@ body {
   background-color: #005fa3;
 }
 
-/* Service section */
+
 h2 {
   text-align: center;
   margin-top: 30px;
   color: #333;
 }
 
-/* Nested links container */
+
 .nested-head {
   display: flex;
   justify-content: center;
@@ -84,7 +84,7 @@ h2 {
   margin-top: 20px;
 }
 
-/* Links styling */
+
 .nested-head a {
   text-decoration: none;
   background-color: #4caf50;
@@ -95,13 +95,13 @@ h2 {
   transition: 0.3s;
 }
 
-/* Hover effect */
+
 .nested-head a:hover {
   background-color: #2e7d32;
   transform: scale(1.05);
 }
 
-/* Hero Section */
+
 .hero {
   height: 400px;
   background: linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)),
@@ -136,14 +136,14 @@ h2 {
   background: darkorange;
 }
 
-/* About Section */
+
 .about{
   text-align: center;
   padding: 50px;
   background: #f4f4f4;
 }
 
-/* Services */
+
 .services{
   text-align: center;
   padding: 50px;
@@ -169,14 +169,14 @@ h2 {
   transition: 0.3s;
 }
 
-/* Special Section */
+
 .special{
   text-align: center;
   padding: 50px;
   background: #ffe8cc;
 }
 
-/* Footer */
+
 .footer{
   text-align: center;
   padding: 15px;
@@ -216,7 +216,7 @@ background:#e68900;
 }
 
 
-/* Footer */
+
 .footer{
   margin-top:40px;
   background:#333;
@@ -393,7 +393,7 @@ margin-top:30px;
   object-fit: cover;
 }
 
-/* Text on Image */
+
 
 .cover-text{
   position: absolute;
